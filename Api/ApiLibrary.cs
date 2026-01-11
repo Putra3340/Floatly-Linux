@@ -118,18 +118,4 @@ public static class ApiLibrary
         string result = await response.Content.ReadAsStringAsync();
         return new Song { Id = result };
     }
-    //public static async Task<Artist> GetArtist(int artistid)
-    //{
-    //    var request = new HttpRequestMessage(HttpMethod.Get, _serverurl + "/api/library/v2/artist/" + artistid);
-    //    var response = await client.SendAsync(request);
-    //    response.EnsureSuccessStatusCode();
-    //    string result = await response.Content.ReadAsStringAsync();
-    //    var options = new JsonSerializerOptions
-    //    {
-    //        PropertyNameCaseInsensitive = true
-    //    };
-    //    return JsonSerializer.Deserialize<Artist>(result, options);
-    //}
-
-    // TODO BITRATE
 }
